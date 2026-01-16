@@ -56,7 +56,7 @@ To build a real-time sign language recognition system capable of accurately iden
 ---
 
 ## 👤 Author
-**Astha Dakhinray**  
+**Aditya Dikshit**  
 BTech CSE (AIML)  
 Focused on AI-driven accessibility and real-world impact projects
 
