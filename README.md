@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sign Language Recognition System 🤟
 
 A machine learning–based Sign Language Recognition system that detects and interprets hand gestures into meaningful text using computer vision and deep learning techniques. This project aims to improve communication accessibility for individuals with hearing or speech impairments.
@@ -65,3 +66,7 @@ Focused on AI-driven accessibility and real-world impact projects
 This project is intended for educational and research purposes.
 
 
+=======
+# Sign-Language-Text-Speech
+It utilizes Python along with libraries such as OpenCV, MediaPipe, NumPy, and TensorFlow/Keras to capture live video input, detect hand landmarks, and classify gestures accurately. A trained machine learning model processes the extracted features and maps them to corresponding characters, words which are then displayed as text on the screen.
+>>>>>>> cdb7851f20407cd6eca94f457abae904af8faeba
